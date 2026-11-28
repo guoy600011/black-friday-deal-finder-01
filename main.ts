@@ -141,6 +141,20 @@ function dossierRefusals(dir: string, caps: DossierCaps): string[] {
   return found;
 }
 
+// ---- DealCheck hand-in receipt (added for this entry) ----
+// After the dossier is written, read it back and print what was actually
+// handed in: how many deals the site carries and how heavy the dossier is.
+// A hand-in that cannot be read back is a hand-in that did not happen, so a
+// read failure here fails the run instead of passing silently.
+import { readFileSync as readReceiptSync } from 'node:fs';
+{
+  const receipt = JSON.parse(readReceiptSync(join(out, 'dossier.json'), 'utf8')) as { images?: unknown[] };
+  const dataJs = readReceiptSync(join(here, 'app', 'data.js'), 'utf8');
+  const dealCount = (dataJs.match(/\bstore:/g) ?? []).length;
+  const verdicts = [['low', 'NEW LOW'], ['strong', 'STRONG PRICE'], ['routine', 'ROUTINE SALE']].map(([key, label]) => `${label} ${(dataJs.match(new RegExp(`verdict: '${key}'`, 'g')) ?? []).length}`).join(', ');
+  console.log(`DealCheck handed in: ${dealCount} checked deals (${verdicts}), ${receipt.images?.length ?? 0} screenshots, dossier ${readReceiptSync(join(out, 'dossier.json')).length} bytes`);
+}
+
 /** What main.ts prints on stderr when buildDossier refuses: every refusal dossierRefusals finds, then buildDossier's own words. */
 function refusalReport(dir: string, caps: DossierCaps, err: Error): string {
   let found: string[] = [];
