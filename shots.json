@@ -1,0 +1,6 @@
+[
+  { "file": "1-all-deals.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-audio.jpg", "path": "#/audio", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-tvs.jpg", "path": "#/tvs", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]
