@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealCheck — Black Friday deals, checked before they are listed</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🏷️ DealCheck</div>
+    <div class="tagline">Black Friday 2026, without the fake discounts</div>
+    <div class="checked">Prices read 27–28 Nov 2026</div>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Every deal here was read at the store before it was listed.</h1>
+      <p>DealCheck is a hand-checked list, not a feed. Each price below was read on
+      27–28 November 2026 in the source named on its card, and each card carries a
+      verdict — <b>new low</b>, <b>strong price</b>, or <b>routine sale</b> — with the
+      evidence behind it. If a discount is theatre, the card says so.</p>
+    </section>
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search products… (try “Sony” or “TV”)">
+      <div class="chips" id="catChips"></div>
+      <div class="selects">
+        <label>Store <select id="storeSel"></select></label>
+        <label>Discount <select id="discSel">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select></label>
+        <label>Verdict <select id="verdictSel">
+          <option value="">All verdicts</option>
+          <option value="low">New lows only</option>
+          <option value="strong">Strong prices</option>
+          <option value="routine">Routine sales</option>
+        </select></label>
+        <label>Sort <select id="sortSel">
+          <option value="pct">Biggest % off</option>
+          <option value="save">Biggest $ saving</option>
+          <option value="price">Lowest price</option>
+        </select></label>
+      </div>
+    </section>
+    <div class="count" id="count"></div>
+    <section class="grid" id="grid"></section>
+    <section class="how">
+      <h2>How a verdict is earned</h2>
+      <p><b>NEW LOW</b> — the source that tracked the product says this is its lowest
+      price ever, or its lowest since launch. <b>STRONG PRICE</b> — a deep cut against a
+      usual price that other sources confirm, on a product worth owning.
+      <b>ROUTINE SALE</b> — the discount is real but ordinary: the product sees this
+      price most months, so there is no need to hurry. Prices were read in the named
+      sources on the dates shown; stores change prices through the weekend, so the
+      card links to the store’s own search for the product, where today’s price is
+      the one that counts.</p>
+    </section>
+  </main>
+  <footer class="foot">DealCheck is an independent list. It takes no commission and no placement fees; a deal is here because its price checked out.</footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

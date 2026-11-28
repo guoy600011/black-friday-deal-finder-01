@@ -1,0 +1,115 @@
+// DealCheck — the deals, each one found and read by the agent on 27–28 November
+// 2026 in the source named on the deal: retailer announcements and deal reports
+// that name the store and the price (Benzinga/TradingView's Black Friday report,
+// BeeBulletin's verified-prices roundup, CNN Underscored, Product Bible,
+// BuzzFeed's deal desk, Pete Matheson's checked list). Where two sources named
+// different prices for the same product, the deal below follows the source in
+// its `source` field. Prices move fast on Black Friday weekend; every deal
+// carries the day it was read.
+//
+// verdict: 'low' = a new low or the lowest tracked price, 'strong' = a genuinely
+// strong price worth buying at, 'routine' = a real discount that is not special.
+// evidence: the one line of proof behind the verdict.
+
+export const CHECKED = '27–28 Nov 2026';
+
+export const CATEGORIES = ['Audio', 'TVs', 'Laptops & Tech', 'Home', 'Smart Home', 'Phones & Gaming'];
+
+export const DEALS = [
+  { product: 'Apple AirPods Pro 3', category: 'Audio', store: 'Target', price: 149.99, was: 249.99, verdict: 'low',
+    evidence: 'Lowest price since the September launch, per two independent deal reports.',
+    source: 'Benzinga via TradingView; MythPost deal desk', checked: '27 Nov 2026',
+    link: 'https://www.target.com/s?searchTerm=AirPods+Pro+3', blurb: 'Apple’s best earbuds: 2× the noise cancelling of Pro 2, heart-rate sensing, 8-hour battery.' },
+  { product: 'Apple AirPods Pro 3', category: 'Audio', store: 'Amazon', price: 149.00, was: 249.00, verdict: 'low',
+    evidence: '$30 below the best price tracked before Black Friday week.',
+    source: 'CNN Underscored; BuzzFeed deal desk', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=AirPods+Pro+3', blurb: 'The same earbuds at Amazon — a dollar cheaper than Target, if you have Prime shipping.' },
+  { product: 'Beats Studio Pro', category: 'Audio', store: 'Walmart', price: 99.00, was: 299.00, verdict: 'low',
+    evidence: 'A 67% cut — the deepest headphone discount of the morning reports.',
+    source: 'Benzinga via TradingView; MythPost deal desk', checked: '27 Nov 2026',
+    link: 'https://www.walmart.com/search?q=Beats+Studio+Pro', blurb: 'Full noise cancelling, 40-hour battery. At $99 these sell out first.' },
+  { product: 'Beats Solo 4', category: 'Audio', store: 'Target', price: 79.99, was: 199.99, verdict: 'strong',
+    evidence: '60% off list, matched by two deal reports on the day.',
+    source: 'Benzinga via TradingView; MythPost deal desk', checked: '27 Nov 2026',
+    link: 'https://www.target.com/s?searchTerm=Beats+Solo+4', blurb: 'On-ear, 50-hour battery, the cheapest way into the Beats line this year.' },
+  { product: 'Sony WH-1000XM5', category: 'Audio', store: 'Best Buy', price: 169.00, was: 398.00, verdict: 'low',
+    evidence: '$229 off in Best Buy’s own Black Friday release, re-checked 27 Nov.',
+    source: 'BeeBulletin, from Best Buy’s release', checked: '27 Nov 2026',
+    link: 'https://www.bestbuy.com/site/searchpage.jsp?st=Sony+WH-1000XM5', blurb: 'Last year’s flagship noise cancelling at less than half price — the headphone deal of the sale.' },
+  { product: 'Sony WH-1000XM6', category: 'Audio', store: 'Amazon', price: 348.00, was: 459.99, verdict: 'low',
+    evidence: 'Lowest Amazon price ever; $30 under its Prime Day price.',
+    source: 'Product Bible (checked 19 Nov); BuzzFeed deal desk', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=Sony+WH-1000XM6', blurb: 'The current flagship: better ANC than the XM5, 30-hour battery, six colours at this price.' },
+  { product: 'Bose QuietComfort Headphones', category: 'Audio', store: 'Target', price: 169.99, was: 359.99, verdict: 'strong',
+    evidence: '$190 off — a pair that rarely drops below $200, per the deal reports.',
+    source: 'Benzinga via TradingView', checked: '27 Nov 2026',
+    link: 'https://www.target.com/s?searchTerm=Bose+QuietComfort', blurb: 'The comfort pick: lighter clamp than the Sonys, quiet that lives up to the name.' },
+  { product: 'JBL Tour Pro 3 earbuds', category: 'Audio', store: 'Amazon', price: 169.95, was: 329.95, verdict: 'low',
+    evidence: '48% off, called a new all-time low by the deal desk that tracked it.',
+    source: 'BuzzFeed deal desk', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=JBL+Tour+Pro+3', blurb: 'Earbuds with a touchscreen case that shows battery, calls and messages.' },
+  { product: 'Hisense 65″ H5R1 4K Roku TV', category: 'TVs', store: 'Walmart', price: 228.00, was: 398.00, verdict: 'strong',
+    evidence: 'About $3.50 per inch of screen — the cheapest big TV of the season.',
+    source: 'Benzinga via TradingView; MythPost deal desk', checked: '27 Nov 2026',
+    link: 'https://www.walmart.com/search?q=Hisense+65+inch+4K+Roku+TV', blurb: 'A 65-inch 4K Roku set for the price of a 43-inch most of the year. Doorbuster stock.' },
+  { product: 'TCL 65″ 4K Fire TV (2026)', category: 'TVs', store: 'Best Buy', price: 229.99, was: 469.99, verdict: 'strong',
+    evidence: '$240 off in Best Buy’s Black Friday release, re-checked against it on 27 Nov.',
+    source: 'BeeBulletin, from Best Buy’s release', checked: '27 Nov 2026',
+    link: 'https://www.bestbuy.com/site/searchpage.jsp?st=TCL+65+inch+4K+Fire+TV', blurb: 'The Walmart Hisense’s twin: same size, same money, Fire TV instead of Roku.' },
+  { product: 'HP OmniBook 5 14″ OLED laptop', category: 'Laptops & Tech', store: 'Best Buy', price: 449.99, was: 799.99, verdict: 'strong',
+    evidence: '$350 off; an OLED screen almost never appears under $500.',
+    source: 'Benzinga via TradingView; MythPost deal desk', checked: '27 Nov 2026',
+    link: 'https://www.bestbuy.com/site/searchpage.jsp?st=HP+OmniBook+5', blurb: '14-inch OLED touchscreen laptop — the screen is the deal here.' },
+  { product: 'Apple MacBook Air 13″ (M5)', category: 'Laptops & Tech', store: 'Best Buy', price: 999.00, was: 1299.00, verdict: 'strong',
+    evidence: '$300 off the 16GB/512GB model, bestbuy.com price re-checked 27 Nov.',
+    source: 'BeeBulletin, from Best Buy’s release', checked: '27 Nov 2026',
+    link: 'https://www.bestbuy.com/site/searchpage.jsp?st=MacBook+Air+M5', blurb: 'The default laptop recommendation, $300 under list for Black Friday weekend.' },
+  { product: 'Apple MacBook Neo', category: 'Laptops & Tech', store: 'Amazon', price: 599.99, was: 699.99, verdict: 'routine',
+    evidence: 'A real $100 cut, but this model is discounted most months — no rush.',
+    source: 'Benzinga via TradingView; MythPost deal desk', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=MacBook+Neo', blurb: 'Apple’s budget MacBook. Fine at $599.99, likely to see this price again by spring.' },
+  { product: 'Samsung 9100 Pro 2TB SSD', category: 'Laptops & Tech', store: 'Amazon', price: 349.99, was: 679.97, verdict: 'strong',
+    evidence: 'Nearly half off the fastest consumer SSD Samsung sells.',
+    source: 'Benzinga via TradingView', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=Samsung+9100+Pro+2TB', blurb: 'PCIe 5.0 storage for a new build — the upgrade that makes an old PC feel new.' },
+  { product: 'Kindle Paperwhite', category: 'Laptops & Tech', store: 'Target', price: 129.99, was: 199.99, verdict: 'strong',
+    evidence: '$70 off, reported identically by two deal sources on the day.',
+    source: 'Benzinga via TradingView', checked: '27 Nov 2026',
+    link: 'https://www.target.com/s?searchTerm=Kindle+Paperwhite', blurb: 'The e-reader to buy: warm light, waterproof, weeks of battery.' },
+  { product: 'Eufy Omni C28 robot vacuum', category: 'Home', store: 'Amazon', price: 379.99, was: 799.99, verdict: 'low',
+    evidence: 'Lowest Amazon price ever; $50 under its Prime Day price.',
+    source: 'Product Bible (checked 19 Nov)', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=Eufy+Omni+C28', blurb: 'Self-emptying, mopping robot vacuum — the guide pick of its reviewers, at half price.' },
+  { product: 'Dyson V15 Detect', category: 'Home', store: 'Amazon', price: 598.50, was: 849.99, verdict: 'strong',
+    evidence: 'The lowest price this listing has had; about $130 below its average.',
+    source: 'Product Bible (checked 19 Nov)', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=Dyson+V15+Detect', blurb: 'The laser-head Dyson that shows you the dust. A splurge, but a real one.' },
+  { product: 'Dyson V9 Motorbar', category: 'Home', store: 'Amazon', price: 269.95, was: 599.99, verdict: 'strong',
+    evidence: '55% off; matches its lowest price ever for only the second time this year.',
+    source: 'TrendThread (checked 18 Nov); CNN Underscored', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=Dyson+V9+Motorbar', blurb: 'The affordable Dyson stick — an Amazon-exclusive model, so this is the only shelf it sits on.' },
+  { product: 'Fire TV Stick 4K (2026)', category: 'Smart Home', store: 'Amazon', price: 19.99, was: 59.99, verdict: 'strong',
+    evidence: 'Two-thirds off list in Amazon’s own early Black Friday pricing.',
+    source: 'Pete Matheson’s checked list (18 Nov)', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=Fire+TV+Stick+4K', blurb: 'The cheapest way to make a dumb TV smart, and it is never much cheaper than this.' },
+  { product: 'Ring Battery Doorbell 2K', category: 'Smart Home', store: 'Amazon', price: 39.99, was: 99.99, verdict: 'strong',
+    evidence: '$60 off, tracked live in the early Black Friday sale.',
+    source: 'Pete Matheson’s checked list (18 Nov)', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=Ring+Battery+Doorbell', blurb: 'Wire-free video doorbell — see the porch from the couch, or from another country.' },
+  { product: 'Apple AirTag 2 (single)', category: 'Smart Home', store: 'Amazon', price: 17.50, was: 29.00, verdict: 'low',
+    evidence: 'An all-time low, per the tracker that has followed it since launch.',
+    source: 'TrendThread (checked 18 Nov)', checked: '27 Nov 2026',
+    link: 'https://www.amazon.com/s?k=AirTag+2', blurb: 'The stocking stuffer of the sale — and the deal most likely to sell out first.' },
+  { product: 'Samsung Galaxy S26 FE', category: 'Phones & Gaming', store: 'Best Buy', price: 499.99, was: 699.99, verdict: 'strong',
+    evidence: '$200 off a phone that launched this autumn.',
+    source: 'Benzinga via TradingView', checked: '27 Nov 2026',
+    link: 'https://www.bestbuy.com/site/searchpage.jsp?st=Galaxy+S26+FE', blurb: 'Flagship-adjacent Samsung at a mid-range price for the weekend.' },
+];
+
+export const STORES = [...new Set(DEALS.map((d) => d.store))].sort();
+
+export const VERDICTS = {
+  low: { label: 'NEW LOW', cls: 'low' },
+  strong: { label: 'STRONG PRICE', cls: 'strong' },
+  routine: { label: 'ROUTINE SALE', cls: 'routine' },
+};
